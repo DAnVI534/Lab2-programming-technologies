@@ -8,13 +8,13 @@
 ```
 lab2-web-vulns/
 ├── app/
-│   ├── app.py              # уязвимое веб-приложение (Flask)
-│   └── requirements.txt
+│   app.py              # уязвимое веб-приложение (Flask)
+│   requirements.txt
 ├── exploits/
-│   ├── exploit_sqli.py     # эксплуатация SQL-инъекции
-│   └── exploit_xss.py      # эксплуатация хранимого XSS
+│    exploit_sqli.py     # эксплуатация SQL-инъекции
+│    exploit_xss.py      # эксплуатация хранимого XSS
 ├── patches/
-│   └── fix-vulnerabilities.diff   # патч обеих уязвимостей
+│    fix-vulnerabilities.diff   # патч обеих уязвимостей
 └── README.md
 ```
 
