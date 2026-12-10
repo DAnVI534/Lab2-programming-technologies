@@ -71,19 +71,19 @@ python app.py
 
 **Главная страница**
 
-![Главная страница](docs/screenshots/01-home.png)
+![Главная страница](screenshots/01-home.png)
 
 **Форма входа** (`/login`)
 
-![Форма входа](docs/screenshots/02-login.png)
+![Форма входа](screenshots/02-login.png)
 
 **Гостевая книга** (`/guestbook`)
 
-![Гостевая книга](docs/screenshots/03-guestbook.png)
+![Гостевая книга](screenshots/03-guestbook.png)
 
 **Личный кабинет** (`/dashboard`) — после входа отображается секрет пользователя
 
-![Личный кабинет](docs/screenshots/04-dashboard.png)
+![Личный кабинет](screenshots/04-dashboard.png)
 
 ## Часть 2. Эксплуатация
 
@@ -102,7 +102,7 @@ python exploit_xss.py      # внедрение <script> в гостевую к�
 обход входа без пароля, выгрузка секрета `FLAG{...}` и сохранение `<script>` без
 экранирования.
 
-![Эксплуатация уязвимого приложения](docs/screenshots/05-exploits-before.png)
+![Эксплуатация уязвимого приложения](screenshots/05-exploits-before.png)
 
 ## Часть 3. Патчи
 
@@ -127,4 +127,4 @@ git apply patches/fix-vulnerabilities.diff
 **Результат запуска тех же скриптов после патча** — ни одна атака больше не
 проходит:
 
-![Эксплуатация после применения патча](docs/screenshots/06-exploits-after.png)
+![Эксплуатация после применения патча](screenshots/06-exploits-after.png)
